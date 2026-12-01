@@ -1,0 +1,24 @@
+:root {
+  --theme-base: #FFEBF0;
+  --theme-bg: #FFFCFD;
+  --theme-surface: #FFFFFF;
+  --theme-dark: #24171F;
+  --theme-text: #2A1B24;
+  --theme-muted: #6E5663;
+  --theme-separator: #D1B3C4;
+  --theme-strong: #E43A96;
+  --theme-soft: #F4A6C8;
+  --theme-error: #D81B60;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--theme-bg);
+  color: var(--theme-text);
+  -webkit-font-smoothing: antialiased;
+}
